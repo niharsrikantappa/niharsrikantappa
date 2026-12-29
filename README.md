@@ -10,7 +10,7 @@ I built this three-part portfolio to explore how autonomous systems move from te
 
 | Stage | Project | What it demonstrates |
 | --- | --- | --- |
-| Simulate | [Autonomous Site Inspection Deployment Simulator](https://github.com/niharsrikantappa/autonomous-site-inspection-simulator) | Failure injection, ROS 2 and Nav2 mission design, acceptance testing, recovery, and escalation. Across 20 simulated missions, the system completed 92% of checkpoints with zero collisions. |
+| Simulate | [Autonomous Site Inspection Deployment Simulator](https://github.com/niharsrikantappa/autonomous-site-inspection-simulator) | Monte Carlo fleet operations across warehouse, construction, and industrial layouts. Simulation v2 compares deployment policies over 12,096 scheduled inspection tasks per policy, measuring completion, SLA, interventions, recovery, traffic delay, operator burden, fleet capacity, and cost. The adaptive policy reached 98.7% completion and 92.7% on-time SLA, with three robots emerging as the capacity knee. |
 | Pilot | [90-Day Autonomous Inspection Pilot Plan](https://github.com/niharsrikantappa/autonomous-inspection-pilot-plan) | Customer discovery, site readiness, supervised deployment, stage gates, KPIs, incident escalation, and an expand, remediate, narrow, or stop decision framework. |
 | Operate | [Autonomy Telemetry and Incident Triage Analyzer](https://github.com/niharsrikantappa/autonomy-telemetry-incident-triage) | Python and SQL analysis of 720 synthetic missions, failure classification, repeat-failure detection, operator burden, and intervention economics. |
 
